@@ -1,0 +1,20 @@
+# Render "Blueprint": creates the three free internet servers for Ovyn's Terror.
+services:
+  - type: web
+    name: ovyn-relay-1
+    runtime: docker
+    plan: free
+    region: virginia   # US East: a fair middle between the US and Europe
+    autoDeploy: false
+  - type: web
+    name: ovyn-relay-2
+    runtime: docker
+    plan: free
+    region: virginia   # US East: a fair middle between the US and Europe
+    autoDeploy: false
+  - type: web
+    name: ovyn-relay-3
+    runtime: docker
+    plan: free
+    region: virginia   # US East: a fair middle between the US and Europe
+    autoDeploy: false
